@@ -1,0 +1,9 @@
+.menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.menu-item {
+  margin: 0 15px;
+}

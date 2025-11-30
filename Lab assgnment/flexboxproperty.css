@@ -1,0 +1,10 @@
+.container {
+  display: flex;
+  background-color: aqua;
+}
+.box1 { flex-grow: 1; 
+background-color: yellow;}
+.box2 { flex-shrink: 1; 
+background-color: gray;}
+.box3 { align-self: flex-end;
+background-color: antiquewhite; }

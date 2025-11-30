@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Form Validation</title>
+</head>
+<body>
+
+  <h3>Enter Your Name</h3>
+  <form onsubmit="return validateName()">
+    <input type="text" id="name" placeholder="Your name" />
+    <button type="submit">Submit</button>
+    <p id="error" style="color:red;"></p>
+  </form>
+
+  <script>
+    function validateName() {
+      const name = document.getElementById("name").value.trim();
+      const error = document.getElementById("error");
+
+      if (name === "") {
+        error.textContent = "Name cannot be empty.";
+        return false;
+      }
+
+      if (!/^[A-Za-z]+$/.test(name)) {
+        error.textContent = "Name must contain only letters.";
+        return false;
+      }
+
+      error.textContent = "";
+      alert("Form submitted successfully!");
+      return true;
+    }
+  </script>
+
+</body>
+</html>
