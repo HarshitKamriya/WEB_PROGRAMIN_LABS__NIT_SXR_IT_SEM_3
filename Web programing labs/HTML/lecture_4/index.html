@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form action="">
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="harshit">
+        <br>
+        <br>
+        <label for="number"> Phone Number: </label>
+        <input type="number" id="number"
+        minlength="10"
+        maxlength="10"
+        required
+        >
+        <br>
+        <br>
+        <label for="nickname">NickName</label>
+        <input type="text" id="nickname" placeholder="harshu" readonly>
+        <br>
+        <br>
+        <label for="pasword">Pasword:</label> 
+        <input type="password" id="password"
+        minlength="5"
+        maxlength="8"
+        required
+        >
+        <br>
+        <br>
+        <!-- Advanced inputs -->
+        <h2>Less Used Inputs</h2>
+        <label for="date">Date :</label>
+        <input type="date" id="date"
+        placeholder="date">
+        <br>
+        <br>
+        <label for="time">Time:</label>
+        <input type="time" id="time">
+        <br>
+        <br>
+        <label for="color">Color:</label>
+        <input type="color" id="color">
+        <br>
+        <br>
+        <label for="file">File:</label>
+        <input type="file" id="file">
+        <br>
+        <br>
+        <label for="week">Week:</label>
+        <input type="week" id="week">
+        <br>
+        <br>
+        <label for="datetime">DateTime: </label>
+        <input type="datetime" 
+        id="datetime">
+        <br>
+        <br>
+        <label for="search">Search:</label>
+        <input type="search" id="search">
+        <br>
+        <br>
+        <!-- Advanced forms -->
+        <h2>Advanced forms</h2>
+        <br>
+        <br>
+        <h3>submit using buttion tag</h3>
+        <button type="submit" > submit   </button>
+        <br>
+        <br>
+        <h2>Patterns</h2>
+        <label for="creditcard">creditcard:</label>
+        <input type="text" id="creditcard" pattern="\d{16}">
+        <br>
+        <br>
+        <label for="credit">Date:</label>
+        <input type="text" id="credit" pattern="^(0[1-9]|[12][0-9]|3[01])/(0[1-9]|1[0-2])/(\d{4})$">
+        <br>
+        <br>
+        <label for="phoneno">Phone No:</label>
+        <input type="text" id="phoneno" pattern= "^\+?\d{0,4}?[\s.-]?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}$">
+
+        <br>
+        <br>
+        <h3> for taking url as input :</h3>
+        <label for="url">URL:</label>
+        <input type="url" id="url">
+        <br>
+        <br>
+
+        <h2>for taking comments as input:</h2>
+        <label for="comments">Comments:</label>
+        <textarea  id="comments" cols="50" rows="10"></textarea>
+
+        <br>
+        <br>
+        <h2>Drop down:</h2>
+        <label for="dropdown">Languages: </label>
+        <select  id="dropdown">
+            <option value="01">HTML</option>
+            <option value="02">CSS</option>
+            <option value="03">JS</option>
+            <option value="04" selected>PYTHON</option>
+        </select>
+        <br>
+        <br>
+        <h2>Check box:</h2>
+        <input type="checkbox" id="coffee" checked>
+        <label for="coffee">Coffee</label>
+        <br>
+        <input type="checkbox" id="coffe" checked>
+        <label for="coffe">Tea</label>
+        <br>
+        <br>
+        <br>
+        <fieldset>
+            <legend>menu card</legend>
+            <input type="checkbox" id="coffee" checked>
+            <label for="coffee">Coffee</label>
+            <br>
+            <input type="checkbox" id="coffe" checked>
+            <label for="coffe">Tea</label>
+
+        </fieldset>
+
+        <br>
+        <br>
+        <fieldset>
+            <legend>Do You agree our term and condition or not</legend>
+            <input type="radio" id="yes" name="terms" checked>
+            <label for="yes">Yes</label>
+            <br>
+            <input type="radio" id="no" name="terms">
+            <label for="no">No</label>
+        </fieldset>
+        <br>
+        <br>
+        <input type="reset">
+        <br>
+        <br>
+        <br>
+        <input type="range" min="100" max="1000" value="200" step="50">
+        <br>
+        <br>
+        <h2>Media:</h2>
+        <h3>Audio and vedio:</h3>
+       
+        
+        <figure>
+
+            <video height="400px"  controls>
+                <source src="./myvideo.mp4" >
+            </video>
+            <figcaption>My videoo</figcaption>
+        </figure>
+        <br>
+        <br>
+        <figure>
+            <img src="./car.jpeg" alt="image of car" height="200px">
+        </figure>
+        <br>
+        <br>
+        <br>
+        <h3>Audio</h3>
+        <!-- <iframe width="560" height="315" src="https://www.youtube.com/embed/pSVk-5WemQ0?si=_LrqZPhQdG7Fhg83" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
+        <figure>
+            <audio src="."></audio>
+        </figure>
+        <h2>hello dear</h2>
+
+
+         
+
+
+
+
+
+
+
+
+
+
+        <br>
+        <br>
+        <br>
+        <br>
+
+        <input type="submit">
+
+
+
+
+
+
+    </form>
